@@ -1,7 +1,7 @@
 import java.util.List;
 import java.util.Scanner;
 
-public class EmployeeCRUD {
+public class Main {
 
     static Scanner sc = new Scanner(System.in);
     static EmployeeDAO dao = new EmployeeDAO();
