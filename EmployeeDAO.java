@@ -13,7 +13,7 @@ public class EmployeeDAO {
 
     private static final String USER = "root";
 
-    private static final String PASSWORD = "password";
+    private static final String PASSWORD = "YOUR_SQL_PASSWORD";
 
 
     // CREATE
